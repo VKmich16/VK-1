@@ -295,15 +295,19 @@ macOS 版基于本仓库中的 Windows 原版移植，感谢原作者。原版�
 
 ## 许可
 
-本仓库采用 **MIT 许可**（见 [`LICENSE`](LICENSE)），覆盖：
+本项目对下列 Windows 版代码和素材采用 [MIT + NO CLAUDE 许可（MITNC-1.0）](LICENSE)。新条款仅适用于项目有权重新授权的部分，第三方内容保留原许可和版权声明。
 
-- **程序代码** —— `windows/` 下的 `.ps1` / `.vbs` / `.cmd`（更早的 v1 / v2 见 `windows-d16a`、`windows-d16b` 标签）
+- **程序代码** —— `windows/` 下的 `.ps1` / `.vbs` / `.cmd`
 - **角色美术** —— `windows/` 下的 `sprite.png`、`sprites/*.png`、`rice.png`、`iron_bowl.png`
 - **音效** —— `windows/` 下的 `hit.mp3`、`feed.mp3`
 
-也就是说：**可以自由使用、修改、再分发，甚至商用**，只要保留版权声明即可。
+除第 2 条列明的 Anthropic 及相关主体外，其他用户可以使用、修改、再分发和商用。复制或分发全部或实质性部分时，须保留版权声明、许可声明和第 2 条。再分发、再许可和衍生作品也须遵守第 2 条的限制。
 
-**不在本许可范围内**（版权归各自作者，本仓库仅为来源存档而保留）：
+独立用户在不代表 Anthropic 或其关联方行事的情况下，仍可为自己的用途选择工具，但这不授予 Anthropic 留存、训练或评估等权利。具体范围以 [许可全文](LICENSE) 为准。由于排除了特定主体，MITNC-1.0 不符合 [OSI 开源定义第 5 条](https://opensource.org/osd)。
+
+已按 MIT 许可发布的版本仍适用原许可。引用旧版本时，请查阅对应提交的许可声明。
+
+**另行授权或保留原有权利的内容**
 
 | 目录 / 标签 | 说明 |
 | --- | --- |
@@ -311,5 +315,4 @@ macOS 版基于本仓库中的 Windows 原版移植，感谢原作者。原版�
 | `windows-d16a` 标签 | 8 个源文件与 `windows-original` 标签相同，另含一份说明 README，仅作版本起点存档 |
 | `dsh-balance-pet-macos/` | 由 [@Andromedahk](https://github.com/Andromedahk) 独立维护，许可以其[独立说明](dsh-balance-pet-macos/README.md)为准 |
 | `output/` | 同上，macOS 版的素材生成记录（提示词与输出图） |
-
-> 想把这里的素材用在自己的项目（包括移植到别的平台）：注明来源即可，无需另行询问。
+| `integration/` | 网页嵌入版沿用[独立说明](integration/README.md)中列出的来源和许可，保留所引用版本的 MIT 声明 |
