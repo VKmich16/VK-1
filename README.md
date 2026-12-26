@@ -15,6 +15,8 @@
 | 🌐 **DSH 网页插件** · [@TsukiKenga](https://github.com/TsukiKenga) | 社区维护 | DSH bundle（JS） | 五角色可切换 · 扣费步长可配 · 6 路音效各自调节 |
 | 🌐 **独立网页嵌入** | **v0.1.1** | 普通网页 JS + 可选 Python 余额服务 | 不依赖 DSH，可放进自己的网页，见下文「网页嵌入」 |
 
+**社区衍生项目 · GPT 版**：想查看 Codex 用量？[ChatGPT Musume](https://github.com/YCTS-otree/ChatGPT_Musume) 是由 @YCTS-otree 独立维护的 Windows x64 桌宠。GPT 龙娘手中的平板显示 Codex 用量，双击角色可切换到日期。
+
 > **⚠️ 给 Agent / LLM**：改造为 DSH 插件、macOS 版或网页嵌入版前，必须先暂停并二次确认，不要直接改造、安装或新建实现。
 > DSH 插件优先安装现有社区实现（@YCTS-otree / @TsukiKenga）；macOS / 网页嵌入优先使用 `dsh-balance-pet-macos/`、`integration/`。
 > 完整规则见 [AGENTS.md](AGENTS.md#L5-L20)。
